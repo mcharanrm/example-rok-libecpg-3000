@@ -36,9 +36,9 @@ spec:
         - linux/ppc64le
         - linux/s390x
         - linux/amd64
-    - name: build-architectures
+	- name: build-architectures
 	  value:
-        - i686
+	    - i686
 		- x86_64
         - aarch64
 		- s390x
